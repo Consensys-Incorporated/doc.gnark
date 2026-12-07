@@ -90,7 +90,7 @@
     "tinypool": "2.2.0",
     "serialize-javascript": "7.1.4",
     "docusaurus-plugin-llms": {
-      "minimatch": "9.0.9"
+      "minimatch": "11.0.10"
     }
   },
   "engines": {
