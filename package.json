@@ -88,7 +88,7 @@
     "webpack": "5.113.0",
     "webpack-dev-middleware": "7.4.6",
     "tinypool": "2.2.0",
-    "serialize-javascript": "7.1.4",
+    "serialize-javascript": "7.1.5",
     "docusaurus-plugin-llms": {
       "minimatch": "11.0.11"
     },
